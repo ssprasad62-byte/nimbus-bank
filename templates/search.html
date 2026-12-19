@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block body %}<h2>Search News</h2>
+<form><input name="q" value="" placeholder="Search..."><button>Go</button></form>
+{% if q %}<p>Results for: {{ q|safe }}</p>{% endif %}{% if err %}<p class="err">{{err}}</p>{% endif %}
+{% for r in rows %}<h4>{{r.title}}</h4><p>{{r.body}}</p>{% endfor %}{% endblock %}

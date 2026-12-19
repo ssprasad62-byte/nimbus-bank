@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block body %}
+<div class="card"><h2>Welcome to Nimbus Bank</h2><p>Manage your money with free online bill pay, mobile deposit and 24/7 account access.</p>
+<p><a href="/download?file=statement.txt">Download sample statement</a></p></div>
+<div class="grid3">
+ <div class="card"><div class="pic">{{ icons['icon-bank']|safe }}</div><h3>Online Banking</h3><p>No stamps or envelopes. Pay bills and move money in seconds, any day of the week.</p></div>
+ <div class="card"><div class="pic">{{ icons['icon-house']|safe }}</div><h3>Real Estate Financing</h3><p>Competitive rates for buying, building or refinancing a home.</p></div>
+ <div class="card"><div class="pic">{{ icons['icon-card']|safe }}</div><h3>Rewards Cards</h3><p>Earn cash back on everyday purchases with no annual fee options.</p></div>
+</div>
+<div class="card"><h4>News</h4>
+<p><b>New savings rates</b><br>Earn more on every deposit this quarter.</p>
+<p><b>Mobile app launch</b><br>Bank on the go with the new Nimbus app.</p>
+<p><b>Scheduled maintenance</b><br>Online banking will be offline Sunday 2-4am.</p>
+</div>
+{% endblock %}

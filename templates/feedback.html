@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block body %}<h2>Feedback</h2>
+<form method="post">Name<input name="name">Message<textarea name="message"></textarea><button>Submit</button></form><hr>
+{% for r in rows %}<p><b>{{ r.name|safe }}</b>: {{ r.message|safe }}</p>{% endfor %}{% endblock %}

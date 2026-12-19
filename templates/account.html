@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block body %}{% if acc %}<h2>Account {{acc.id}}</h2><p>Type: {{acc.type}}</p><p>Balance: ${{acc.balance}}</p>{% else %}<p>Not found.</p>{% endif %}{% endblock %}
